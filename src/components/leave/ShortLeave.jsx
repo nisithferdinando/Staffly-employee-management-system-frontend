@@ -23,7 +23,6 @@ const ShortLeave = () => {
     toTime: twoHoursLater,
     remarks: "",
   });
-
   const [errors, setErrors] = useState({});
   const [loading, setLoading] = useState(false);
   const [minDate, setMinDate] = useState("");
