@@ -253,7 +253,7 @@ const EmployeeLeave = () => {
                         Allowed Leave
                       </th>
                       <th className="px-4 py-2 text-left text-lg font-semibold text-gray-700">
-                        Used Leaved
+                        Used Leave
                       </th>
                       <th className="px-4 py-2 text-left text-lg font-semibold text-gray-700">
                         Remaining Leave
