@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import Tab from "../../components/modal/Tab";
 import EmployeeLeave from "../../components/leave/EmployeeLeave";
+import ShortLeave from "../../components/leave/ShortLeave";
 
 const EmployeeLeavePage = () => {
   const [activeKey, setActiveKey] = useState("leave");
@@ -18,7 +19,7 @@ const EmployeeLeavePage = () => {
     {
       key: "short_leave",
       title: "Short Leave",
-      content: <div>Short Leave Content</div>,
+      content: <div><ShortLeave/></div>,
     },
     {
       key: "half_day",
